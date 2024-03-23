@@ -12,6 +12,6 @@
 
 * [Revue de presse](https://drive.google.com/file/d/1GDSbgxj3itZYOv4vE2SHcOODzUrQTOni/view?usp=drive_link)
 
-* [Observatoire suite et fin - Premières acquisitions et traitement]()
+* [Observatoire suite et fin - Premières acquisitions et traitement](https://drive.google.com/file/d/1MaF6ePx-9_y199QOrkK3BhqomVQ8fJVM/view?usp=drive_link)
 
 * [Modélisation 3D pour l'astronomie avec OpenSCAD](https://drive.google.com/file/d/1g8eVQl-q4K2EhFMrt5Sc1PLjiJEaUD1j/view?usp=drive_link)
