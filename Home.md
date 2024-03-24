@@ -1,3 +1,5 @@
-## Présentations lors des réunions du club
+# Index principal
 
-* [2023-2024](wiki/Présentations-lors-des-réunions-2023-2024)
+* [Historique des présentations lors des réunions du club](wiki/Historique-des-présentations-réunions-club)
+
+* [Parcours thématiques](wiki/Parcours-thématiques)
