@@ -14,4 +14,4 @@
 
 * [Observatoire suite et fin - Premières acquisitions et traitement](https://drive.google.com/file/d/1MaF6ePx-9_y199QOrkK3BhqomVQ8fJVM/view?usp=drive_link)
 
-* [Modélisation 3D pour l'astronomie avec OpenSCAD](https://drive.google.com/file/d/1g8eVQl-q4K2EhFMrt5Sc1PLjiJEaUD1j/view?usp=drive_link) ([fichiers utilisés pour la démo en live](https://github.com/LeCocherAstro/3D_models/tree/main/Live%20demo%202024-03-15))
+* [Modélisation 3D pour l'astronomie avec OpenSCAD](https://drive.google.com/file/d/1g8eVQl-q4K2EhFMrt5Sc1PLjiJEaUD1j/view?usp=drive_link) (et [fichiers](https://github.com/LeCocherAstro/3D_models/tree/main/Live%20demo%202024-03-15) utilisés pour la démo en live)
