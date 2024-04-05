@@ -2,6 +2,10 @@
 
 * [La machine d'Anticythère](https://drive.google.com/file/d/13pw5j5JtwPckU6JLhBWVnA6hVmwXNSKr/view?usp=drive_link)
 
+# 26 janvier 2024
+
+* [La lumière](https://drive.google.com/file/d/1Bz_G2x1PvscukCpf-RDmZdgoGFThFb_I/view?usp=drive_link)
+
 # 9 février 2024
 
 * [Le ciel de février](https://drive.google.com/file/d/1HT-et62DNtyGekI9KWgzK6uKxJ3IowDw/view?usp=drive_link) 
