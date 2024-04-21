@@ -23,3 +23,10 @@
 # 29 mars 2024
 
 * [Danse avec les stars partie 1](https://drive.google.com/file/d/1vP1wXaPwPMOGhawpZeSk1MRB1rXi8b_X/view?usp=drive_link)
+
+# 12 avril 2024
+
+* [Danse avec les stars partie 2](https://drive.google.com/file/d/1YTlYofdh7pyF4ELU8t0M9NBJxm3Sw9R6/view?usp=share_link)
+
+* [Revue de presse](https://drive.google.com/file/d/1NIBYDcLIJLnG7cBq2rRT3J21fG87azSb/view?usp=share_link)
+
