@@ -30,3 +30,10 @@
 
 * [Revue de presse](https://drive.google.com/file/d/1NIBYDcLIJLnG7cBq2rRT3J21fG87azSb/view?usp=share_link)
 
+# 17 mai 2024
+
+* [l’astronomie des anciens] (lien pas encore disponible)
+* Le ciel de mai (lien pas encore disponible)
+* [Revue de presse](https://drive.google.com/file/d/14PStDxgpqNtSTOidN30ranK-pwEURCN5/view?usp=share_link)
+* [Séance astrophoto du 8 mai (M51, M63, triplet du Lion)](https://drive.google.com/file/d/11BFz-XETLgCGsPmcCFgxy2zYPAz-eqg3/view?usp=share_link)
+* [Aurore boréale du 10 au 11 mai] (lien pas encore disponible)
