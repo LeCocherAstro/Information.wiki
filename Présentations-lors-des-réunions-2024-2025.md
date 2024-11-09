@@ -5,3 +5,9 @@
 # 12 octobre 2024
 
 * [La revue de presse](https://drive.google.com/file/d/1__VsF6HrLk2u4St6-xeq_xPHWSlkjxbH/view?usp=drive_link)
+
+# 08 novembre 2024
+
+* [Que peut-on voir dans le ciel la nuit](https://drive.google.com/file/d/1dFOExUZ0LvGIePvKScsF0cE_N9Azc250/view?usp=drive_link) (Etienne)
+
+* [Avancement du chantier autofocus](https://drive.google.com/file/d/1NK2NA8H3TcZhxCpe86D_0phvjkjBs96P/view?usp=drive_link) (Gilles)
