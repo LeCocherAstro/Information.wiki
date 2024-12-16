@@ -18,3 +18,10 @@
 
 * [Autofocus DIY, le verdict](https://drive.google.com/file/d/1UNeRJmZoHZQNuSkzE3kqzR0XT_XVFESQ/view?usp=drive_link) (Gilles)
 
+# 13 décembre 2024
+
+* Conférence sur la Lune (à venir) (Pascal)
+
+* [Le ciel du mois](https://drive.google.com/file/d/1OO_MsE3Z5YQyZK02L68uY-ZGR3MrVCPK/view?usp=drive_link) (Isabelle)
+
+* [Mise en station d'une monture équatoriale, théorie et astuces (partie 1)](https://drive.google.com/file/d/1kuTiJGm0mbPq1okZdyho1fRTmID5CmLb/view?usp=drive_link) (Nicolas, Mickaël et Gilles)
