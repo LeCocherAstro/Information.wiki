@@ -22,6 +22,24 @@
 
 * Conférence sur la Lune (à venir) (Pascal)
 
-* [Le ciel du mois](https://drive.google.com/file/d/1OO_MsE3Z5YQyZK02L68uY-ZGR3MrVCPK/view?usp=drive_link) (Isabelle)
+* [Le ciel du mois - décembre](https://drive.google.com/file/d/1OO_MsE3Z5YQyZK02L68uY-ZGR3MrVCPK/view?usp=drive_link) (Isabelle)
 
 * [Mise en station d'une monture équatoriale, théorie et astuces (partie 1)](https://drive.google.com/file/d/1kuTiJGm0mbPq1okZdyho1fRTmID5CmLb/view?usp=drive_link) (Nicolas, Mickaël et Gilles)
+
+# 17 janvier 2025
+
+* Assemblée générale
+
+# 31 janvier 2025
+
+* [Navigation astronomique ancestrale en Polynésie](https://drive.google.com/file/d/1t92aeU9B1qFsuQuyL6KllgMQkS8tga7M/view?usp=drive_link) (Edouard)
+
+* [Le ciel du mois - février](https://drive.google.com/file/d/14o9RaFWCEjX3WXRa-lefVLgAGyoTbHIH/view?usp=drive_link) (Isabelle)
+
+* [La revue de presse](https://drive.google.com/file/d/1sWSkL23D_jV0EV1lkdss-cbGsEMyFZMC/view?usp=drive_link) (Gilles)
+
+* [Présentation lunette DIY ø80](https://drive.google.com/file/d/17ubDhStk4dXNtFefrJXMjmbUPRW9udtM/view?usp=drive_link) (Pierre)
+
+* [Solution "push to" simple et gratuite pour lunette DIY](https://drive.google.com/file/d/11SRaCWGKmoKX61lh7ZHgSchyNsdcTZgB/view?usp=drive_link) (Gilles)
+
+
