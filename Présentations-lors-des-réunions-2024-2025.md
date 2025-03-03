@@ -42,4 +42,10 @@
 
 * [Solution "push to" simple et gratuite pour lunette DIY](https://drive.google.com/file/d/11SRaCWGKmoKX61lh7ZHgSchyNsdcTZgB/view?usp=drive_link) (Gilles)
 
+# 28 février 2025
+
+* [Guy Boistel - Collaborations pro-am en astronomie - Exemples dans le domaine des étoiles variables](https://drive.google.com/file/d/1jYmoH_Tf7d9XEKcTLRDnL_qfpI6NPztT/view?usp=drive_link)
+  * [Annexe 1 : l'observation visuelle des étoiles variables](https://drive.google.com/file/d/1QXbsY2qPhDt2opPW2KhEra-Yqe9ERjtq/view?usp=drive_link)
+  * [Annexe 2 : Mémoire en Histoire de l’Astronomie](https://drive.google.com/file/d/1mGgyWq7M4G6RTFPnqz3J0-kj5TfATUt8/view?usp=drive_link)
+  * [Annexe 3 : fiche sur les étoiles variables (Edouard)](https://drive.google.com/file/d/1wwZRNCO8YfpNxxI9kG1P6OH5Q7ffZ-36/view?usp=drive_link)
 
