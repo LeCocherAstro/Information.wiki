@@ -4,6 +4,7 @@
 * [27 décembre (#10) : tableau d'hiver et le Cocher](https://drive.google.com/file/d/1V4WFRO0IgLwiI-AxYfW4pIrtMX7RGsXa/view?usp=download) 
 * [10 janvier (#12) : les Gémeaux](https://drive.google.com/file/d/1B8FwuK1eevgJuCiPBuGWzvZ8al5PGM4C/view?usp=download) 
 * [07 février (#16) : le Taureau](https://drive.google.com/file/d/1fHtm81aK92Hbv5JsiCQZ8OUv0V9qigqx/view?usp=download) 
+* [14 février (#17) : les Pleiades](https://drive.google.com/file/d/1SOpiNWVr8VKNv8YrrKNR6n2tcHS18NGn/view?usp=download) 
 
 # Printemps
 
