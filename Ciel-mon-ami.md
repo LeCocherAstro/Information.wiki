@@ -8,6 +8,7 @@
 * [31 janvier (#15) : Les Chiens](https://drive.google.com/file/d/1FtxDrYgl9MvKSjgG__nAemKknTDBbgjI/view?usp=download)
 * [07 février (#16) : le Taureau](https://drive.google.com/file/d/1fHtm81aK92Hbv5JsiCQZ8OUv0V9qigqx/view?usp=download) 
 * [14 février (#17) : les Pleiades](https://drive.google.com/file/d/1SOpiNWVr8VKNv8YrrKNR6n2tcHS18NGn/view?usp=download) 
+* [21 février (#18) : le Licorne et le Lièvre](https://drive.google.com/file/d/1wVnmLqWH_GS97VXBc_d6DvFz0AA1tlhH/view?usp=download) 
 
 # Printemps
 
