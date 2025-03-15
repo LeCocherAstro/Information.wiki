@@ -49,3 +49,9 @@
   * [Annexe 2 : Mémoire en Histoire de l’Astronomie](https://drive.google.com/file/d/1mGgyWq7M4G6RTFPnqz3J0-kj5TfATUt8/view?usp=drive_link)
   * [Annexe 3 : fiche sur les étoiles variables (Edouard)](https://drive.google.com/file/d/1wwZRNCO8YfpNxxI9kG1P6OH5Q7ffZ-36/view?usp=drive_link)
 
+# 14 mars 2025
+
+* [Les météorites](https://drive.google.com/file/d/1v9zsxnLKWUPT2-TXWozYubS-gS2JiWVd/view?usp=drive_link) (Maxime) + [Vidéo YouTube](https://youtube.com/watch?v=_3B7qCfNibo) de Maxime sur la réalisation de lames minces évoquée pendant la présentation
+
+* [La revue de presse](https://drive.google.com/file/d/1iweFKPWxd280-DVZ5iVI76MfP7u4R091/view?usp=drive_link) (Gilles)
+
