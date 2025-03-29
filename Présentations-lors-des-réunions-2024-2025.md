@@ -57,4 +57,6 @@
 
 # 28 mars 2025
 
+* [Eclipses de soleil et de lune](https://drive.google.com/file/d/1uhTt1U0aKRILU0_yNkxscBttOJlkTd1t/view?usp=drive_link) (Pascal)
+* [Le ciel du mois - mars](https://drive.google.com/file/d/1t7p3u-OxHjTwVss3EkP4Z_lFPzm8ORJt/view?usp=drive_link) (Isabelle, présenté par Pascal)
 * [La revue de presse](https://drive.google.com/file/d/10dvJoX0ty45k2zkuF3O3tdKzWn0ajUVW/view?usp=drive_link) (Gilles)
