@@ -18,6 +18,7 @@
 * [20 mars (#22) : Bonjour le printemps](https://drive.google.com/file/d/16ymCzcKwTaWEjnXdJ4BmRmvwsKBiSdH5/view?usp=download)
 * [27 mars (#23) : Tableau du printemps](https://drive.google.com/file/d/1_RylO3wp3pVp9RLg7tdcmPurcCZRRgr2/view?usp=download)
 * [03 avril (#24) : Les Ourses](https://drive.google.com/file/d/1z2bhn-esa0VG9eiRX0Ol-4jgdl2ywNAi/view?usp=download)
+* [10 avril (#25) : Dragon, petit Lion, Girafe et Lynx](https://drive.google.com/file/d/1VO5GWpKHrQrpdlVSdTVuRQ-kPOyv9bjO/view?usp=download)
 
 # Eté
 
