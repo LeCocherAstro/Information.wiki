@@ -60,3 +60,9 @@
 * [Eclipses de soleil et de lune](https://drive.google.com/file/d/1uhTt1U0aKRILU0_yNkxscBttOJlkTd1t/view?usp=drive_link) (Pascal)
 * [Le ciel du mois - mars](https://drive.google.com/file/d/1t7p3u-OxHjTwVss3EkP4Z_lFPzm8ORJt/view?usp=drive_link) (Isabelle, présenté par Pascal)
 * [La revue de presse](https://drive.google.com/file/d/10dvJoX0ty45k2zkuF3O3tdKzWn0ajUVW/view?usp=drive_link) (Gilles)
+
+# 25 avril 2025
+
+* [Balade astronomique autour d'une  photo](https://drive.google.com/file/d/1b-P89dI3qi_ZDdeIBl4cCUA3VKFge1IG/view?usp=download)
+* Le ciel du mois - avril (Isabelle) - En attente du fichier
+* La revue de presse (Gilles) - En attente du fichier
