@@ -65,4 +65,4 @@
 
 * [Balade astronomique autour d'une  photo](https://drive.google.com/file/d/1b-P89dI3qi_ZDdeIBl4cCUA3VKFge1IG/view?usp=download)
 * Le ciel du mois - avril (Isabelle) - En attente du fichier
-* La revue de presse (Gilles) - En attente du fichier
+* [La revue de presse](https://drive.google.com/file/d/1ZrEAeWgWRVwunrdmL7ziOZGkvZHwM-Oe/view?usp=download) (Gilles)
