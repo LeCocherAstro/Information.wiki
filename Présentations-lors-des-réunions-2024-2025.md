@@ -64,5 +64,5 @@
 # 25 avril 2025
 
 * [Balade astronomique autour d'une  photo](https://drive.google.com/file/d/1b-P89dI3qi_ZDdeIBl4cCUA3VKFge1IG/view?usp=download) (Edouard)
-* Le ciel du mois - avril (Isabelle) - En attente du fichier
+* [Le ciel du mois - avril](https://drive.google.com/file/d/1IlCAO50cFJ0FQPJlcnjiWP4OJzy9JulB/view?usp=download) (Isabelle)
 * [La revue de presse](https://drive.google.com/file/d/1ZrEAeWgWRVwunrdmL7ziOZGkvZHwM-Oe/view?usp=download) (Gilles)
