@@ -22,6 +22,7 @@
 * [17 avril (#26) : le Lion](https://drive.google.com/file/d/1BTtkZK5F0N0GhzCnoB0ErR1lMWyvILyJ/view?usp=download)
 * [24 avril (#27) : Hydre et Cancer](https://drive.google.com/file/d/1jhdn0kmZC8r7bSgk89AQVa-zaGWfoNdT/view?usp=download)
 * [01 mai (#28) : Corbeau et Coupe](https://drive.google.com/file/d/1l9Fy6xlLHhfQxIk36pvs9uf6fX77mos9/view?usp=download)
+* [08 mai (#29) : Chiens de Chasse et Bouvier](https://drive.google.com/file/d/1d354YMXVpDVl8lDdNwxNKdq1x5CBN8D0/view?usp=download)
 
 # Eté
 
