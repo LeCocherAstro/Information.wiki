@@ -67,7 +67,7 @@
 * [Le ciel du mois - avril](https://drive.google.com/file/d/1IlCAO50cFJ0FQPJlcnjiWP4OJzy9JulB/view?usp=download) (Isabelle)
 * [La revue de presse](https://drive.google.com/file/d/1ZrEAeWgWRVwunrdmL7ziOZGkvZHwM-Oe/view?usp=download) (Gilles)
 
-# 15 mai 2025
+# 16 mai 2025
 
 * [Astronautique](https://drive.google.com/file/d/1LyLWTtla7ItpQmgXafjvmu57IREBGyyv/view?usp=download) (Edouard)
 * Restauration d'un vieux téléscope et session de photos de la lune (Etienne)
