@@ -66,3 +66,10 @@
 * [Balade astronomique autour d'une  photo](https://drive.google.com/file/d/1b-P89dI3qi_ZDdeIBl4cCUA3VKFge1IG/view?usp=download) (Edouard)
 * [Le ciel du mois - avril](https://drive.google.com/file/d/1IlCAO50cFJ0FQPJlcnjiWP4OJzy9JulB/view?usp=download) (Isabelle)
 * [La revue de presse](https://drive.google.com/file/d/1ZrEAeWgWRVwunrdmL7ziOZGkvZHwM-Oe/view?usp=download) (Gilles)
+
+# 15 mai 2025
+
+* [Astronautique](https://drive.google.com/file/d/1LyLWTtla7ItpQmgXafjvmu57IREBGyyv/view?usp=download) (Edouard)
+* Restauration d'un vieux téléscope et session de photos de la lune (Etienne)
+* [La revue de presse](https://drive.google.com/file/d/13fd7_a0X0f12oSzmwRa4WuFixhbO1iNf/view?usp=download) (Gilles)
+* [Appel à contributions sur 3 projets en cours](https://drive.google.com/file/d/1U4dPiDNjpMFaqfdJXxns_Be9gMGgNIxX/view?usp=download) (Gilles)
