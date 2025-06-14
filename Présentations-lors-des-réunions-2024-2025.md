@@ -73,3 +73,7 @@
 * Restauration d'un vieux téléscope et session de photos de la lune (Etienne)
 * [La revue de presse](https://drive.google.com/file/d/13fd7_a0X0f12oSzmwRa4WuFixhbO1iNf/view?usp=download) (Gilles)
 * [Appel à contributions sur 3 projets en cours](https://drive.google.com/file/d/1U4dPiDNjpMFaqfdJXxns_Be9gMGgNIxX/view?usp=download) (Gilles)
+
+# 13 juin 2025
+
+* [L'astronomie dans tous ses états](https://drive.google.com/file/d/17_wSo9_b1BMkNYcUBbtva4nzCK_69y_I/view?usp=download) (Edouard)
