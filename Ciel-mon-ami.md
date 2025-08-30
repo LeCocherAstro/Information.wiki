@@ -33,7 +33,20 @@
 # Eté
 
 * [19 juin (#35) : C'est l'été](https://drive.google.com/file/d/1ACU-xlvslXRX2MQQhqiKs_0myiMpV5tA/view?usp=download)
-_A VENIR_
+* [(#36) : tableau été](https://drive.google.com/file/d/1JggIHoqTjSXtV88JplKEvooG4-trKK80/view?usp=download)
+* [(#37) : Hercule](https://drive.google.com/file/d/1UzBSJrphIg6Xm21V4kBWJo28VhU40Qcx/view?usp=download)
+* [(#38) : La couronne Boréale](https://drive.google.com/file/d/1l3QqxotBll5ElOsKJ4WACeRcIzKH_9hB/view?usp=download)
+* [(#39) : Ophiucus et serpent](https://drive.google.com/file/d/1prUtxXSdry5A_9ijMbUc9qLoABUKaR3q/view?usp=download)
+* [(#40) : Scorpion et Balance](https://drive.google.com/file/d/14bc4AN19I3Ct33M7KUcKJA_RrhVKUmQx/view?usp=download)
+* [(#41) : Sagittaire](https://drive.google.com/file/d/1MjtDnQinj6eSQU3T7c8_NsPCwPkKxTeL/view?usp=download)
+* [(#42) : Ecu de Sobieski](https://drive.google.com/file/d/1Ihwi7Ihdwr9kfb_WH9PH-FHTHIIly0OG/view?usp=download)
+* [(#43) : le Triangle de l'été](https://drive.google.com/file/d/1_bjNnaxvEG3goSSWdcKms3WhGvCvpz5g/view?usp=download)
+* [(#44-1) : Le petit renard et la fleche](https://drive.google.com/file/d/14objhsWB2CCqeJEerWEnkG3mJV8_qZEZ/view?usp=download)
+* [(#44-2) : Le nocturlabe](https://drive.google.com/file/d/1aTHQGk7JhFQGlL_-E9sjT_lLN8OiUPkP/view?usp=download)
+* [(#45) : Le Dauphin - le petit cheval - calibrer sa main](https://drive.google.com/file/d/1aTHQGk7JhFQGlL_-E9sjT_lLN8OiUPkP/view?usp=download)
+* [(#46) : Le Capricorne et le trou noir](https://drive.google.com/file/d/1HIHGL8jMc2yu10crXsf-CVlRFLG3k24w/view?usp=download)
+* [(#47) : Le Verseau et les erastes](https://drive.google.com/file/d/1mMF8ycYPyA9bUhq8mQzfKBbI3eNdnmSB/view?usp=download)
+* _A VENIR_
 
 # Automne
 
