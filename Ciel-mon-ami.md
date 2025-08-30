@@ -25,7 +25,6 @@
 * [08 mai (#29) : Chiens de Chasse et Bouvier](https://drive.google.com/file/d/1d354YMXVpDVl8lDdNwxNKdq1x5CBN8D0/view?usp=download)
 * [15 mai (#30) : Chevelure de Bérénice](https://drive.google.com/file/d/1LiXc_YzFGASt02f0xMb35YqV_CfsVykL/view?usp=download)
 * [22 mai (#31) : La Vierge](https://drive.google.com/file/d/10V3YmuNuBO7Kz1mpV8wkQ5D-DOQfOxBL/view?usp=download)
-
 * [29 mai (#32) : Centaure & Loup](https://drive.google.com/file/d/1IJ-ge3-JZePKMSe0En5z3iISWf0X1i6l/view?usp=download)
 * [05 juin (#33) : Sextant, Boussole & Machine pneumatique](https://drive.google.com/file/d/1IlhmBv9d1L3jP9UG1yIpF4UKF3N69q7Z/view?usp=download)
 * [12 juin (#34) : Rappel repères du printemps](https://drive.google.com/file/d/1HO2JaDswwuzh9YXqTGaOHVwajJxFJoJd/view?usp=download)
