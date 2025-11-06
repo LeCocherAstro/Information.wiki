@@ -1,3 +1,5 @@
+[Table des "Ciel Mon Ami"](https://drive.google.com/file/d/1Y-LVMiy38oEieNuxPRqJpD6hkCW4kNiZ/view?usp=download)
+
 # Hiver
 
 * [20 décembre (#09) : tableau d'hiver et le grand G](https://drive.google.com/file/d/1rW6HNZXFckRvgTioCKEQ-HjCFvE9T_qK/view?usp=download) 
@@ -45,8 +47,16 @@
 * [(#45) : Le Dauphin - le petit cheval - calibrer sa main](https://drive.google.com/file/d/1aTHQGk7JhFQGlL_-E9sjT_lLN8OiUPkP/view?usp=download)
 * [(#46) : Le Capricorne et le trou noir](https://drive.google.com/file/d/1HIHGL8jMc2yu10crXsf-CVlRFLG3k24w/view?usp=download)
 * [(#47) : Le Verseau et les erastes](https://drive.google.com/file/d/1mMF8ycYPyA9bUhq8mQzfKBbI3eNdnmSB/view?usp=download)
-* _A VENIR_
 
 # Automne
 
-_A VENIR_
+* [(#48) - Les poissons et bilan]()
+* [(#1) - Autour de Pégase](https://drive.google.com/file/d/1LifbvWwIqkSq2vTh7E8oqsChEraOSsF-/view?usp=download)
+* [(#2) - Bélier](https://drive.google.com/file/d/1gBqm8IHbGOvEHMCV-V1C7A1ZcQmGo58R/view?usp=download)
+* [(#3) - Persée](https://drive.google.com/file/d/159jjY12vCyWIya-1wBEfkLq1cLOs6VL9/view?usp=download)
+* [(#4) - Andromède Céphée Cassiopée](https://drive.google.com/file/d/1GvzwBOr8VaMVdHuuTm-9olbxhx1wJJlV/view?usp=download)
+* [(#5) - Les 4 stations et le triangle  automne](https://drive.google.com/file/d/1QUB_2AWphxDqO0rv60T1QLonuLuCGc0Y/view?usp=download)
+* [(#6) - La polaire et grande ourse](https://drive.google.com/file/d/1PEZf3UO6V9qPUVZXKfOdZ1Bc6XDO9hms/view?usp=download)
+* [(#7) - Les repères et symétries](https://drive.google.com/file/d/1KqXCAo3I7cxz35NBzcmtgfVvElpC4EPs/view?usp=download)
+* [(#8) - Cephéide M31 Exoplanète](https://drive.google.com/file/d/1zWbAKu2ayhHDICjBb8tFPhnJ9RbHZ1HV/view?usp=download)
+* [(11) - Noël et le ciel christianisé](https://drive.google.com/file/d/1O0KySiAOiwN8fNtfVBGbQZ7GXDklJ2ww/view?usp=download)
