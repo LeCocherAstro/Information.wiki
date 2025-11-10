@@ -44,7 +44,7 @@
 * [(#43) : le Triangle de l'été](https://drive.google.com/file/d/1_bjNnaxvEG3goSSWdcKms3WhGvCvpz5g/view?usp=download)
 * [(#44-1) : Le petit renard et la fleche](https://drive.google.com/file/d/14objhsWB2CCqeJEerWEnkG3mJV8_qZEZ/view?usp=download)
 * [(#44-2) : Le nocturlabe](https://drive.google.com/file/d/1aTHQGk7JhFQGlL_-E9sjT_lLN8OiUPkP/view?usp=download)
-* [(#45) : Le Dauphin - le petit cheval - calibrer sa main](https://drive.google.com/file/d/1aTHQGk7JhFQGlL_-E9sjT_lLN8OiUPkP/view?usp=download)
+* [(#45) : Le Dauphin - le petit cheval - calibrer sa main](https://drive.google.com/file/d/17nztUp9P9lEBaqFwlTa0sXt5oIbxg0kN/view?usp=download)
 * [(#46) : Le Capricorne et le trou noir](https://drive.google.com/file/d/1HIHGL8jMc2yu10crXsf-CVlRFLG3k24w/view?usp=download)
 * [(#47) : Le Verseau et les erastes](https://drive.google.com/file/d/1mMF8ycYPyA9bUhq8mQzfKBbI3eNdnmSB/view?usp=download)
 
