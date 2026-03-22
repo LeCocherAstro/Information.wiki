@@ -7,7 +7,7 @@
 * [La précession](https://drive.google.com/file/d/1HROmn3LzkFlDo2aaUciP7jyV1G6aoHS6/view?usp=drive_link) (Nicolas)
 * [Le ciel du mois](https://drive.google.com/file/d/1gmd8TtxFBKI13VSeu7eitMrmYR_CYXvZ/view?usp=drive_link) (Isabelle)
 
-# mars 2026
+# 13 mars 2026
 
 * Conférence de Guy Boistel sur les étoiles variables (présentation non disponible)
 * [Objets du ciel profond, épisode 1 : les amas ouverts](https://drive.google.com/file/d/1AcDhBMUB8a1z7K22Kl2mjt2T7MzDiJ1s/view?usp=drive_link) (Caroline et Pierre) avec les [notes associées](https://drive.google.com/file/d/1OyqexiJNu0vw1LkHg8U5NkhADjp_a4Bs/view?usp=drive_link)
