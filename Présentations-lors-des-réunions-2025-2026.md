@@ -16,5 +16,5 @@
 # 27 mars 2026
 
 * [Désignations stellaires](https://drive.google.com/file/d/1nCOl4Awoo54V8jYZ584dFj792_pHmj9m/view?usp=drive_link) (Nicolas)
-* [Les nébuleuses diffuses](https://drive.google.com/file/d/14HPwr0PcsNgN-SAY6zIpPvh7cwm1Fx8m/view?usp=drive_link) (Pierre et Nicolas)
+* [Les nébuleuses diffuses](https://drive.google.com/file/d/14HPwr0PcsNgN-SAY6zIpPvh7cwm1Fx8m/view?usp=drive_link) (Pierre et Nicolas) avec les [notes associées](https://drive.google.com/file/d/1OinboQCPLyEE_VO8h1m9FS6DFUNrjTib/view?usp=drive_link)
 * [Radio astronomie](https://drive.google.com/file/d/1Ps0H2fphvhdVmDkDqGokPdjqfcTn6SLA/view?usp=drive_link) (Christophe)
