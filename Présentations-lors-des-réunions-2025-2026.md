@@ -19,7 +19,7 @@
 * [Les nébuleuses diffuses](https://drive.google.com/file/d/14HPwr0PcsNgN-SAY6zIpPvh7cwm1Fx8m/view?usp=drive_link) (Pierre et Nicolas) avec les [notes associées](https://drive.google.com/file/d/1OinboQCPLyEE_VO8h1m9FS6DFUNrjTib/view?usp=drive_link)
 * [Radio astronomie](https://drive.google.com/file/d/1Ps0H2fphvhdVmDkDqGokPdjqfcTn6SLA/view?usp=drive_link) (Christophe)
 
-# 10 avril mars 2026
+# 10 avril 2026
 
 * [Les nébuleuses planétaires](https://drive.google.com/file/d/1T7uTeMt-YIS7iATl0Yeg2FvkyOYHnOYQ/view?usp=drive_link) (Pierre et Gilles) avec les [notes associées](https://drive.google.com/file/d/16P_Gc6zYUrvxb5o-2-Ahu_pwKFd2FtWX/view?usp=drive_link)
 * [Découverte de la Lune dans les environs des sites d'alunissage des missions Apollo (partie 2)](https://drive.google.com/file/d/1h6CKk8WysDwZ2ktdwYJ1zVo8e-_qJhej/view?usp=drive_link) (Etienne)
