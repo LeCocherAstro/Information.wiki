@@ -24,3 +24,9 @@
 * [Les nébuleuses planétaires](https://drive.google.com/file/d/1T7uTeMt-YIS7iATl0Yeg2FvkyOYHnOYQ/view?usp=drive_link) (Pierre et Gilles) avec les [notes associées](https://drive.google.com/file/d/16P_Gc6zYUrvxb5o-2-Ahu_pwKFd2FtWX/view?usp=drive_link)
 * [Découverte de la Lune dans les environs des sites d'alunissage des missions Apollo (partie 2)](https://drive.google.com/file/d/1h6CKk8WysDwZ2ktdwYJ1zVo8e-_qJhej/view?usp=drive_link) (Etienne)
 * [Le ciel du mois d'avril](https://drive.google.com/file/d/1hmDdzBjZd-avUW5R3dxHKn61BU0Y4ztg/view?usp=drive_link) (Isabelle)
+
+# 12 juin 2026
+
+* [Simulations dans l'Univers](https://drive.google.com/file/d/1TEbyjNbG1DThztrZ6CuI55_6-Okjuc0p/view?usp=drive_link) (Pierre)
+* [Motorisation des montures / Erreur Périodique](https://drive.google.com/file/d/1Q4JrHP2zDj5s5HzL8cSMuXP1a9_e-l-8/view?usp=drive_link) (Mickaël)
+* [Le ciel du mois de juin](https://drive.google.com/file/d/1rUf9_2Mlhv35-AYMKBSY1MpQ95CG7fb0/view?usp=drive_link) (Isabelle)
